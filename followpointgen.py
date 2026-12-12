@@ -1,7 +1,4 @@
 #!/usr/bin/env python3
-
-# THIS IS VIBED WITH DEEPSEEK !!
-
 """followpointgen.py -- grow / hold / shrink / hold followpoint for osu!lazer.
 
 Run from the skin folder:
@@ -26,7 +23,7 @@ from PIL import Image
 # ------------------------------------------------------------------ knobs
 N      = 36   # frames in one loop
 GROW   = 6    # 0 -> full size
-HOLD   = 18   # full size
+HOLD   = 6   # full size
 SHRINK = 6    # full size -> 0
 # OFF = N - GROW - HOLD - SHRINK  (the final invisible hold)
 
